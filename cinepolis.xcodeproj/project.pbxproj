@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		35FD51062EA9A8340089FCAB /* sonido.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 35FD51052EA9A8340089FCAB /* sonido.mp3 */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		35C468502E9732BD00B7E9E6 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,6 +31,7 @@
 		35C468422E9732BC00B7E9E6 /* cinepolis.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = cinepolis.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		35C4684F2E9732BD00B7E9E6 /* cinepolisTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = cinepolisTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		35C468592E9732BD00B7E9E6 /* cinepolisUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = cinepolisUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		35FD51052EA9A8340089FCAB /* sonido.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = sonido.mp3; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -75,6 +80,7 @@
 		35C468392E9732BC00B7E9E6 = {
 			isa = PBXGroup;
 			children = (
+				35FD51052EA9A8340089FCAB /* sonido.mp3 */,
 				35C468442E9732BC00B7E9E6 /* cinepolis */,
 				35C468522E9732BD00B7E9E6 /* cinepolisTests */,
 				35C4685C2E9732BD00B7E9E6 /* cinepolisUITests */,
@@ -212,6 +218,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				35FD51062EA9A8340089FCAB /* sonido.mp3 in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
